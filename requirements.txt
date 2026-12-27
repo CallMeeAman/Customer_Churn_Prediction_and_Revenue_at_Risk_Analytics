@@ -4,5 +4,5 @@ seaborn
 imbalanced-learn
 pandas
 numpy
-scikit-learn
+scikit-learn=1.9.1
 matplotlib
